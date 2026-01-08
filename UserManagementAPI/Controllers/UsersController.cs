@@ -1,6 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using UserManagementAPI.Models;
 using System.ComponentModel.DataAnnotations;
+using UserManagementAPI.Domain.Dtos;
 
 namespace UserManagementAPI.Controllers
 {
@@ -11,8 +12,8 @@ namespace UserManagementAPI.Controllers
         // In-memory storage for demonstration purposes
         private static List<User> _users = new List<User>
         {
-            new User { Id = 1, Name = "John Doe", Email = "john@example.com", Role = "Admin", CreatedAt = DateTime.Now },
-            new User { Id = 2, Name = "Jane Smith", Email = "jane@example.com", Role = "User", CreatedAt = DateTime.Now }
+            new User { Id = 1, Name = "David Jam", Email = "dav1jam@example.com", Role = "Admin", CreatedAt = DateTime.Now },
+            new User { Id = 2, Name = "Peter Shrek", Email = "petzza07@example.com", Role = "User", CreatedAt = DateTime.Now }
         };
         private static int _nextId = 3;
 
@@ -195,20 +196,5 @@ namespace UserManagementAPI.Controllers
                 return false;
             }
         }
-    }
-
-    // Request DTOs for validation
-    public class CreateUserRequest
-    {
-        public string Name { get; set; } = string.Empty;
-        public string Email { get; set; } = string.Empty;
-        public string Role { get; set; } = string.Empty;
-    }
-
-    public class UpdateUserRequest
-    {
-        public string? Name { get; set; }
-        public string? Email { get; set; }
-        public string? Role { get; set; }
     }
 }

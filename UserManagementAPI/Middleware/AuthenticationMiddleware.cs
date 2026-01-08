@@ -10,7 +10,7 @@ namespace UserManagementAPI.Middleware
         private readonly RequestDelegate _next;
         private readonly ILogger<AuthenticationMiddleware> _logger;
 
-        // Simple token for demonstration - in production, use proper JWT tokens
+        // Simple token for demonstration
         private const string ValidToken = "Bearer demo-token-12345";
 
         public AuthenticationMiddleware(RequestDelegate next, ILogger<AuthenticationMiddleware> logger)

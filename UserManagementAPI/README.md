@@ -12,15 +12,15 @@ An ASP.NET Core Web API for managing users with CRUD operations, validation, and
 
 ## Technologies
 
-- ASP.NET Core 10.0
-- C# 13
+- ASP.NET Core 8.0
+- C# 12
 - Swagger/OpenAPI
 
 ## Getting Started
 
 ### Prerequisites
 
-- .NET 10.0 SDK
+- .NET 8.0 SDK
 - Visual Studio 2022
 
 ### Running the Application
@@ -93,6 +93,10 @@ UserManagementAPI/
 │   └── RequestLoggingMiddleware.cs
 ├── Models/
 │   └── User.cs
+├── Domain/
+|   └──Dtos
+│     └── CreateUserRequest.cs
+|     └── UpdateUserRequest.cs
 ├── Program.cs
 └── README.md
 ```
@@ -103,4 +107,4 @@ Toki Adedapo Israel
 
 ## Assignment
 
-This project was completed as part of the "Back-end Development with Microsoft Copilot" course assignment.
+This project was completed as part of the "Back-end Development with .Net Copilot" course assignment.
